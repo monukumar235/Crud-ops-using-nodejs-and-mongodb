@@ -1,0 +1,20 @@
+doctype html
+html
+  head
+    title User Data
+  body
+    h1 User Data
+
+    table(border=1)
+      tr
+        th Name
+        th Age
+        th Phone
+        th City
+
+      each user in users
+        tr
+          td= user.name
+          td= user.age
+          td= user.phone
+          td= user.city
